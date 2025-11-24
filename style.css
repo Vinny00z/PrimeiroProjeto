@@ -1,0 +1,148 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    background-image: url(assets/win.png);
+    background-size: cover;          
+}
+
+
+#wrapper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container{
+    height: 500px;
+    width: 400px;
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(10px);           
+    -webkit-backdrop-filter: blur(10px); 
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px rgba(7, 134, 35, 0.2);
+    opacity: 80%;
+}
+
+.welcome{
+    color: #000000;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.welcome h1{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.welcome p{
+    font-style: italic;
+    font-size: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.login{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"], input[type="password"]{
+    height: 40px;
+    width: 320px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-bottom: 1px solid #515151;
+    background: transparent;
+    outline: none;
+    display: block;
+}
+
+input[type="text"]::placeholder, input[type="password"]::placeholder{
+    color: #000000;
+}
+
+label{
+    position: absolute;
+    left: 5px;
+    top: 10px;
+}
+
+input[type="submit"]{
+    height: 40px;
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    border:1px solid #ffffff;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.erro{
+    text-align: center;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.erro a{
+    color: #ffffff;
+
+}
+
+.erro a:hover{
+    color: rgba(170, 207, 6, 0.795);
+}
+
+.cadas{
+    margin-top: 15px;
+}
+
+footer{
+    text-align: center;
+    height: 50px;
+    margin-top: -50px;
+}
+
+footer a{
+    margin-right: 15px;
+    text-decoration: none;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+/* SIGNUP */
+
+.container-signup{
+    height: 570px;
+    width: 400px;
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(10px);           
+    -webkit-backdrop-filter: blur(10px); 
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px rgba(7, 134, 35, 0.2);
+    opacity: 80%;
+}
